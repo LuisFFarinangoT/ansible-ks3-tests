@@ -8,7 +8,7 @@
   tasks:
     # Upgrade RHEL family OS packages
     - name: Upgrade RHEL Family OS packages
-      yum:
+      dnf:
         name: '*'
         state: latest
       when: ansible_os_family == "RedHat"
